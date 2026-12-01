@@ -25,5 +25,19 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Les épreuves",
+      "url": "epreuves.html"
+    },
+    {
+      "name": "Accueillir et encadrer",
+      "url": "accueillir-et-encadrer.html"
+    },
+    {
+      "name": "Questions fréquentes",
+      "url": "questions-frequentes.html"
+    }
   ]
 }
