@@ -664,7 +664,7 @@
   }
   function init() {
     var somms = Array.prototype.filter.call(document.querySelectorAll('nav.somm'), function (s) {
-      return s.querySelectorAll('li a').length >= 2;
+      return s.querySelectorAll('li a').length >= 1;
     });
     if (!somms.length) return;
     css();
