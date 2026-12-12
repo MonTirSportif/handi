@@ -1,12 +1,18 @@
 /* MonTirSportif – site Handi : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-handi-2026-12-12-selecteur';
+var VERSION = 'mts-handi-2026-12-12-outils';
 var PRECACHE = [
   "./",
   "img/icones.svg",
   "a-propos.html",
   "accueillir-et-encadrer.html",
   "encadrer-en-competition.html",
+  "fiche-premier-accueil.html",
+  "accessibilite-du-stand.html",
+  "quiz-encadrant.html",
+  "preparation-mentale.html",
+  "glossaire.html",
+  "facile-a-lire.html",
   "annonce.html",
   "c-est-nouveau.html",
   "epreuves.html",
@@ -14,6 +20,11 @@ var PRECACHE = [
   "epreuves/p2-pistolet-10m-sh1-femmes.html",
   "epreuves/p3-pistolet-25m-sh1.html",
   "epreuves/p4-pistolet-50m-sh1.html",
+  "epreuves/f6-pistolet-10m-clf.html",
+  "epreuves/f7-carabine-10m-couche-clf.html",
+  "epreuves/f10-pistolet-25m-standard-sh1.html",
+  "epreuves/f12-carabine-50m-3x40-sh2.html",
+  "epreuves/f13-carabine-50m-couche-clf.html",
   "epreuves/r1-carabine-10m-debout-sh1-hommes.html",
   "epreuves/r2-carabine-10m-debout-sh1-femmes.html",
   "epreuves/r3-carabine-10m-couche-sh1.html",
