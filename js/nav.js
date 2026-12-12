@@ -35,6 +35,7 @@
     'epreuves/p3-pistolet-25m-sh1.html': ['P3 Pistolet 25 m SH1', 'epreuves.html'],
     'epreuves/p4-pistolet-50m-sh1.html': ['P4 Pistolet 50 m SH1', 'epreuves.html'],
     'accueillir-et-encadrer.html': ['Accueillir et encadrer', 'index.html'],
+    'encadrer-en-competition.html': ['Encadrer en compétition', 'accueillir-et-encadrer.html'],
     'questions-frequentes.html': ['Questions fréquentes', 'index.html'],
     'navigation.html': ['Naviguer dans le site', 'index.html'],
     'c-est-nouveau.html': ["C'est nouveau", 'index.html'],
