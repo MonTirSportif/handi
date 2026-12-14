@@ -51,7 +51,7 @@ var PRECACHE = [
   "img/logo.webp",
   "img/picto-handy.webp",
   "js/listen.js",
-  "js/nav.js?v=20261213stabq14",
+  "js/nav.js?v=20261214secu",
   "js/search.js?v=20261202q14",
   "js/share.js?v=20261201bq14",
   "manifest.webmanifest"
