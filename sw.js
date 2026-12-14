@@ -1,6 +1,6 @@
 /* MonTirSportif – site Handi : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-handi-2026-12-13-stab2';
+var VERSION = 'mts-handi-2026-12-13-stab2-qcm';
 var PRECACHE = [
   "./",
   "img/icones.svg",
@@ -51,9 +51,9 @@ var PRECACHE = [
   "img/logo.webp",
   "img/picto-handy.webp",
   "js/listen.js",
-  "js/nav.js?v=20261213stab",
-  "js/search.js?v=20261202",
-  "js/share.js?v=20261201b",
+  "js/nav.js?v=20261213stabq14",
+  "js/search.js?v=20261202q14",
+  "js/share.js?v=20261201bq14",
   "manifest.webmanifest"
 ];
 
