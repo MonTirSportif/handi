@@ -1,6 +1,6 @@
 /* MonTirSportif – site Handi : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-handi-2026-12-15-secu-favoris';
+var VERSION = 'mts-handi-2026-12-22-lien-guide-epreuves';
 var PRECACHE = [
   "./",
   "img/icones.svg",
